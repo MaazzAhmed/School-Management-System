@@ -1,0 +1,10 @@
+101,Dr. Anderson,Cardiology,dr.anderson@email.com,Mon, Wed, Fri - 9 AM
+102,Dr. Davis,Pediatrics,dr.davis@email.com,Tue, Thu - 10 AM
+103,Dr. Wilson,Orthopedics,dr.wilson@email.com,Mon, Wed - 11 AM
+104,Dr. Moore,Neurology,dr.moore@email.com,Tue, Thu - 2 PM
+105,Dr. Garcia,Gynecology,dr.garcia@email.com,Mon, Fri - 10 AM
+106,Dr. Johnson,Dermatology,dr.johnson@email.com,Tue, Thu - 9 AM
+107,Dr. Martinez,Ophthalmology,dr.martinez@email.com,Mon, Wed, Fri - 1 PM
+108,Dr. Smith,Oncology,dr.smith@email.com,Tue, Thu - 3 PM
+109,Dr. Brown,Psychiatry,dr.brown@email.com,Mon, Wed - 2 PM
+110,Dr. Lee,General Surgery,dr.lee@email.com,Tue, Thu - 1 PM
